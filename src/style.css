@@ -1142,7 +1142,6 @@ main:focus {
 
 .project-media {
   overflow: hidden;
-  border-bottom: 1px solid var(--color-border);
   background: var(--color-accent-soft);
 }
 
@@ -1150,6 +1149,7 @@ main:focus {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
+  object-position: center;
   transition: transform 400ms var(--ease-out);
 }
 
@@ -1209,8 +1209,7 @@ main:focus {
   }
 
   .project-card.is-featured .project-media {
-    border-bottom: 0;
-    border-right: 1px solid var(--color-border);
+    border: 0;
   }
 
   .project-card.is-featured .project-image {

@@ -27,55 +27,56 @@ export interface Project {
  */
 export const projects: Project[] = [
   {
-    title: { en: 'Project One (placeholder)', fi: 'Projekti yksi (paikkamerkki)' },
+    title: { en: 'Personal Expense Tracker', fi: 'Menojen seurantatyökalu' },
     description: {
-      en: 'Describe your strongest project here: what problem it solves, what you built, and what you learned along the way. Two or three sentences is plenty.',
-      fi: 'Kuvaile tässä vahvin projektisi: minkä ongelman se ratkaisee, mitä rakensit ja mitä opit matkan varrella. Kaksi tai kolme lausetta riittää.',
+      en: 'A website designed to help users manage their personal finances and better understand their spending habits. Users can record income and expenses, categorize transactions and monitor their financial balance. Through this project, I developed my skills in data handling, form validation, dynamic interface updates and local data storage.',
+      fi: 'Verkkosivu, jonka tarkoituksena on helpottaa henkilökohtaisen talouden hallintaa ja omien kulutustottumusten hahmottamista. Käyttäjä voi kirjata tuloja ja menoja, luokitella tapahtumia sekä seurata taloudellista tilannettaan. Projektin aikana kehitin osaamistani tiedonkäsittelyssä, lomakkeiden validoinnissa, käyttöliittymän dynaamisessa päivittämisessä ja tiedon paikallisessa tallentamisessa.',
     },
     image: {
-      file: 'project-placeholder-1.svg',
+      file: 'expense-tracker.png',
       alt: {
-        en: 'Placeholder screenshot for Project One',
-        fi: 'Projekti yhden kuvakaappauksen paikkamerkki',
+        en: 'Personal expense tracker application screenshot',
+        fi: 'Menojen seurantatyökalun kuvakaappaus',
       },
     },
-    technologies: ['TypeScript', 'Vite', 'CSS'],
-    liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com/kamillaka',
+    technologies: ['TypeScript', 'Vite', 'CSS3', 'HTML5', 'LocalStorage'],
+    liveUrl: 'https://kamillaka.github.io/expense-tracker/',
+    repoUrl: 'https://github.com/KamillaKa/expense-tracker',
     featured: true,
   },
   {
-    title: { en: 'Project Two (placeholder)', fi: 'Projekti kaksi (paikkamerkki)' },
+    title: { en: 'Productivity Timer & Task Planner', fi: 'Keskittymisajastin ja tehtävienhallinta' },
     description: {
-      en: 'A short description of another project, for example a school assignment where you worked with a database or in a team.',
-      fi: 'Lyhyt kuvaus toisesta projektista, esimerkiksi koulutehtävästä, jossa työskentelit tietokannan kanssa tai tiimissä.',
+      en: 'A productivity website designed to support time management, concentration and the organization of daily tasks. The application combines a customizable Pomodoro timer with task management, allowing users to structure their work and breaks. Through this project, I gained experience in time-based programming logic, application state management and interactive interface development.',
+      fi: 'Verkkosivu, jonka tavoitteena on tukea ajanhallintaa, keskittymistä ja päivittäisten tehtävien organisointia. Sovellus yhdistää mukautettavan Pomodoro-ajastimen ja tehtävienhallinnan, joiden avulla käyttäjä voi rytmittää työskentelyään ja taukojaan. Projektin aikana sain kokemusta aikaan perustuvan ohjelmointilogiikan toteuttamisesta, sovelluksen tilanhallinnasta ja interaktiivisten käyttöliittymien kehittämisestä.',
     },
     image: {
-      file: 'project-placeholder-2.svg',
+      file: 'focus-planner.png',
       alt: {
-        en: 'Placeholder screenshot for Project Two',
-        fi: 'Projekti kahden kuvakaappauksen paikkamerkki',
+        en: 'Focus planner application screenshot',
+        fi: 'Keskittymis- ja ajanhallintasovelluksen kuvakaappaus',
       },
     },
-    technologies: ['JavaScript', 'HTML', 'MariaDB'],
-    liveUrl: 'https://example.com',
-    repoUrl: 'https://github.com/kamillaka',
+    technologies: ['HTML5', 'CSS3', 'TypeScript', 'LocalStorage', 'Vitest'],
+    liveUrl: 'https://kamillaka.github.io/focus-planner/',
+    repoUrl: 'https://github.com/KamillaKa/focus-planner',
   },
   {
-    title: { en: 'Project Three (placeholder)', fi: 'Projekti kolme (paikkamerkki)' },
+    title: { en: 'Personal Bookshelf', fi: 'Lukemisen seurantatyökalu' },
     description: {
-      en: 'A short description of a third project. This could be a UI/UX case, a design prototype or a small personal experiment.',
-      fi: 'Lyhyt kuvaus kolmannesta projektista. Se voi olla UI/UX-tapaus, suunnitteluprototyyppi tai pieni oma kokeilu.',
+      en: 'A website for organizing personal book collections and keeping track of reading progress. Users can manage their books, update reading statuses, rate completed books and filter their collection. This project helped me develop my skills in data management, search and filtering functionality, and user-centered interface design.',
+      fi: 'Verkkosivu henkilökohtaisen kirjakokoelman järjestämiseen ja lukemisen edistymisen seuraamiseen. Käyttäjä voi hallita kirjakokoelmaansa, päivittää kirjojen lukutilannetta, antaa arvosanoja sekä suodattaa kokoelman sisältöä. Projektin avulla kehitin osaamistani tiedonhallinnassa, haku- ja suodatustoimintojen toteuttamisessa sekä käyttäjäkeskeisessä käyttöliittymäsuunnittelussa.',
     },
     image: {
-      file: 'project-placeholder-3.svg',
+      file: 'bookshelf-tracker.png',
       alt: {
-        en: 'Placeholder screenshot for Project Three',
-        fi: 'Projekti kolmen kuvakaappauksen paikkamerkki',
+        en: 'Bookshelf tracker application screenshot',
+        fi: 'Kirjahyllyseurantasovelluksen kuvakaappaus',
       },
     },
-    technologies: ['HTML', 'CSS', 'MongoDB'],
-    repoUrl: 'https://github.com/kamillaka',
+    technologies: ['HTML5', 'CSS3', 'TypeScript', 'LocalStorage', 'Vitest'],
+    liveUrl: 'https://kamillaka.github.io/bookshelf-tracker/',
+    repoUrl: 'https://github.com/KamillaKa/bookshelf-tracker',
   },
 ];
 
@@ -83,6 +84,8 @@ function createProjectLink(href: string, label: string, projectTitle: string): H
   const link = document.createElement('a');
   link.className = 'project-link';
   link.href = href;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
 
   // Visible text stays short; screen readers also hear the project name.
   const visibleText = document.createElement('span');

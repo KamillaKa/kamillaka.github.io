@@ -1,73 +1,251 @@
-# kamillaka.github.io
+# Personal Portfolio
 
-My personal portfolio, built with **Vite + TypeScript + HTML + CSS**, with no frameworks.
-English and Finnish are both supported.
+A personal portfolio website designed to showcase my technical skills, educational background, and web development projects.
 
-## Running it locally
+The website was developed as part of a 15 ECTS project during my Information and Communication Technology studies at Metropolia University of Applied Sciences, specializing in Digital Media and Web Technologies.
+
+The project focuses on frontend development, UI/UX design, accessibility, responsiveness, and creating a clear and user-friendly digital experience.
+
+## Live Website
+
+[View my portfolio](https://kamillaka.github.io/)
+
+## Features
+
+- Responsive design for mobile, tablet, and desktop devices
+- Bilingual content in English and Finnish
+- Dynamic language switching without page reloads
+- Automatic browser language detection
+- Persistent language preferences using localStorage
+- Dynamically generated project cards
+- Interactive design and code showcase
+- Responsive navigation with active section highlighting
+- Scroll-based animations and subtle transitions
+- Contact form with input validation and Formspree integration
+- Keyboard navigation and visible focus indicators
+- Reduced motion support
+- Semantic HTML and accessibility-focused design
+- SEO metadata and Open Graph support
+- Automated deployment to GitHub Pages
+
+## Technologies
+
+### Frontend
+
+- HTML5
+- CSS3
+- TypeScript
+- Vite
+
+### Web APIs
+
+- DOM API
+- Web Storage API (localStorage)
+- Fetch API
+- Intersection Observer API
+
+### Libraries and Services
+
+- Fontsource
+- Fraunces variable font
+- Formspree
+
+### Development and Deployment
+
+- Node.js
+- npm
+- Git
+- GitHub
+- GitHub Actions
+- GitHub Pages
+
+## Design and User Experience
+
+The website uses a dark visual theme with pink accents, expressive typography, and a consistent visual hierarchy.
+
+The design emphasizes:
+
+- Clear and intuitive navigation
+- Readable typography and appropriate spacing
+- Consistent visual elements
+- Responsive and flexible layouts
+- Accessible interactive components
+- Subtle animations that support the user experience
+- Easy access to projects and contact information
+
+CSS custom properties are used to maintain consistent styling and make future visual changes easier.
+
+## Technical Implementation
+
+The portfolio is built with vanilla TypeScript, HTML, and CSS without a frontend framework or a premade website template.
+
+Vite provides the development environment and production build process, while TypeScript is used to implement interactive features, manage translations, render project cards, and handle form validation.
+
+The website is structured into separate modules to improve readability and maintainability.
+
+The application does not require a dedicated backend or database. Contact form submissions are handled through Formspree, while language preferences are stored locally in the browser.
+
+## Internationalization
+
+The website supports both English and Finnish through a custom internationalization implementation.
+
+Translations are managed centrally using TypeScript. The language can be changed without reloading the page, and the selected preference is saved using localStorage.
+
+The document language, relevant accessibility labels, image descriptions, and form validation messages are updated according to the selected language.
+
+## Accessibility
+
+Accessibility has been considered throughout the design and development process.
+
+The implementation includes:
+
+- Semantic HTML elements
+- Logical heading structure
+- Keyboard-accessible navigation
+- Visible keyboard focus states
+- Skip-to-content navigation
+- Alternative text for images
+- Accessible form labels and validation messages
+- Appropriate ARIA attributes
+- Reduced motion support
+- Responsive text and layout
+
+These features are intended to improve usability for visitors with different needs, devices, and browsing preferences.
+
+## Project Structure
+
+```text
+kamillaka.github.io/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── public/
+│   ├── images/
+│   ├── favicon.svg
+│   └── og-image.png
+├── src/
+│   ├── main.ts
+│   ├── style.css
+│   ├── translations.ts
+│   ├── i18n.ts
+│   ├── projects.ts
+│   └── contact-form.ts
+├── index.html
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 22.12 or newer within a supported release
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
 
 ```bash
-npm install      # first time only
-npm run dev      # starts a local dev server (open the URL it prints)
-npm run build    # type-checks and builds the site into dist/
-npm run preview  # previews the built site
+git clone https://github.com/KamillaKa/kamillaka.github.io.git
+cd kamillaka.github.io
 ```
 
-## Project structure
+Install dependencies:
 
-```
-index.html              Page structure (all sections)
-src/
-  main.ts               Starts everything: menu, header, hero card, animations
-  translations.ts       ALL text in English and Finnish  ← edit text here
-  i18n.ts               Language switching logic (EN / FI)
-  projects.ts           Project list + card rendering    ← add projects here
-  contact-form.ts       Contact form validation & sending
-  style.css             All styles. Colors/fonts are CSS variables at the top
-public/
-  favicon.svg           Browser tab icon
-  og-image.png          Image shown when the link is shared (1200 × 630)
-  images/               Portrait and project screenshots
-.github/workflows/      Automatic deployment to GitHub Pages
+```bash
+npm install
 ```
 
-## ✏️ Things to replace
+Start the development server:
 
-Search the project for `✏️` and `[Placeholder` to find everything. The main ones:
+```bash
+npm run dev
+```
 
-| What | Where |
-| --- | --- |
-| Email address | `index.html` (contact section, 2 places) |
-| LinkedIn URL | `index.html` (contact section + footer) |
-| GitHub URL | `index.html` and `src/projects.ts` (currently `github.com/kamillaka`) |
-| About text, quick facts, study dates | `src/translations.ts` (`about.*`, `education.*`) |
-| Projects | `src/projects.ts`. Screenshots go in `public/images/projects/` |
-| Portrait | Add a photo to `public/images/` and update the `<img>` in the about section |
-| Contact form | Set `FORM_ENDPOINT` in `src/contact-form.ts` (e.g. a Formspree URL), or delete the `<form>` |
-| Social preview image | `public/og-image.png` |
+Open the local URL displayed in the terminal.
 
-### Editing text
+### Production Build
 
-All visible text lives in `src/translations.ts`. The English text in `index.html` is only
-a fallback for visitors without JavaScript and for search engines, so it's good to keep it
-roughly in sync, but `translations.ts` is what visitors see.
+Run TypeScript type checking and create an optimized production build:
 
-To add new text: add a key to `en`, then TypeScript will remind you to add it to `fi`,
-and use it in HTML with `data-i18n="your.key"`. For attributes use `data-i18n-aria-label`
-or `data-i18n-alt`.
+```bash
+npm run build
+```
 
-### Adding a project
+Preview the production build locally:
 
-Copy one of the objects in the `projects` array in `src/projects.ts` and edit it.
-`liveUrl` and `repoUrl` are optional. Set `featured: true` on (at most) one project to
-give it a wide card. Screenshots look best at 1200 × 750 px (16:10).
+```bash
+npm run preview
+```
 
-### Changing the look
+## Content Management
 
-Edit the CSS variables at the top of `src/style.css` (`--color-accent`, `--font-display`
-and so on). Check text contrast stays at least 4.5:1 if you change colors.
+The website is designed to be easily updated and extended.
 
-## Deploying to GitHub Pages
+| Content | Location |
+|---------|----------|
+| Page structure | `index.html` |
+| Colors, typography, and layouts | `src/style.css` |
+| English and Finnish translations | `src/translations.ts` |
+| Language switching | `src/i18n.ts` |
+| Project information | `src/projects.ts` |
+| Contact form functionality | `src/contact-form.ts` |
+| Images and screenshots | `public/images/` |
+| Interactive functionality | `src/main.ts` |
 
-1. Push to the `main` branch on GitHub.
-2. In the repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. Every push to `main` now builds and publishes the site to https://kamillaka.github.io/.
+New projects can be added by updating the project data in `src/projects.ts` and adding the corresponding screenshots to the public images directory.
+
+## Deployment
+
+The website is hosted on GitHub Pages.
+
+GitHub Actions automatically installs dependencies, builds the project, and deploys the generated production files whenever changes are pushed to the main branch.
+
+The production build is generated in the `dist/` directory.
+
+## Learning Outcomes
+
+Throughout this project, I developed my understanding of:
+
+- Planning and structuring a complete website
+- Frontend development with TypeScript
+- Responsive web design
+- UI/UX design and visual consistency
+- Web accessibility
+- Internationalization
+- Browser APIs and local storage
+- Form validation and external service integration
+- Version control and project documentation
+- Automated deployment and static web hosting
+
+The project also provided experience in developing a website from initial planning and design to implementation, testing, and publication.
+
+## Future Development
+
+The portfolio is intended to evolve alongside my professional and technical skills.
+
+Potential future improvements include:
+
+- Adding new projects and detailed project case studies
+- Expanding existing project descriptions
+- Further accessibility and usability improvements
+- Additional performance optimization
+- Expanding automated testing
+- Refining the visual design and interactive features
+
+## Author
+
+**Kamilla Karenius**
+
+Information and Communication Technology  
+Digital Media and Web Technologies  
+Metropolia University of Applied Sciences
+
+- [Portfolio](https://kamillaka.github.io/)
+- [GitHub](https://github.com/KamillaKa)
+- [LinkedIn](https://www.linkedin.com/in/kamilla-karenius/)
