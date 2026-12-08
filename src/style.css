@@ -206,12 +206,6 @@ main:focus {
   padding-inline: var(--gutter);
 }
 
-/* Makes leftover placeholder text easy to spot */
-.placeholder-text {
-  color: var(--color-text-muted);
-  font-style: italic;
-}
-
 /* =========================================================
    Skip link
    ========================================================= */
@@ -1373,10 +1367,6 @@ main:focus {
 .timeline-specialization {
   color: var(--color-accent-strong);
   font-weight: 500;
-}
-
-.timeline-content .placeholder-text {
-  margin-top: var(--space-xs);
 }
 
 /* =========================================================

@@ -21,10 +21,6 @@ export interface Project {
   featured?: boolean;
 }
 
-/*
- * ✏️ PLACEHOLDER PROJECTS: replace these with your own.
- * To add a project, copy one object and edit it. The layout adapts automatically.
- */
 export const projects: Project[] = [
   {
     title: { en: 'Personal Expense Tracker', fi: 'Menojen seurantatyökalu' },

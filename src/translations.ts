@@ -113,7 +113,7 @@ const en = {
   // Contact form
   'form.title': 'Send a message',
   'form.notice':
-    'Heads up: this form isn’t connected to a sending service yet. Email is the most reliable way to reach me.',
+    'This form sends messages directly through a contact form service. Email is also available below.',
   'form.name': 'Name',
   'form.email': 'Email',
   'form.message': 'Message',
@@ -126,7 +126,7 @@ const en = {
   'form.messageRequired': 'Please write a message.',
   'form.fixErrors': 'Please fix the highlighted fields and try again.',
   'form.notConnected':
-    'Your message was not sent because this form isn’t connected yet. Please email me directly instead.',
+    'Your message could not be sent through the form. Please email me directly instead.',
   'form.success': 'Thank you! Your message has been sent.',
   'form.failure': 'Something went wrong and your message was not sent. Please try again or email me directly.',
 
@@ -231,7 +231,7 @@ const fi: Record<TranslationKey, string> = {
 
   'form.title': 'Lähetä viesti',
   'form.notice':
-    'Huomio: lomaketta ei ole vielä yhdistetty lähetyspalveluun. Sähköposti on varmin tapa tavoittaa minut.',
+    'Lomakkeen kautta lähetetyt viestit välitetään suoraan yhteydenottopalvelun avulla. Voit myös lähettää sähköpostia alla olevaan osoitteeseen.',
   'form.name': 'Nimi',
   'form.email': 'Sähköposti',
   'form.message': 'Viesti',
@@ -244,7 +244,7 @@ const fi: Record<TranslationKey, string> = {
   'form.messageRequired': 'Kirjoita viesti.',
   'form.fixErrors': 'Korjaa korostetut kentät ja yritä uudelleen.',
   'form.notConnected':
-    'Viestiäsi ei lähetetty, koska lomaketta ei ole vielä yhdistetty. Lähetä minulle mieluummin sähköpostia.',
+    'Viestiä ei voitu lähettää lomakkeen kautta. Lähetä minulle mieluummin sähköpostia.',
   'form.success': 'Kiitos! Viestisi on lähetetty.',
   'form.failure': 'Jokin meni vikaan, eikä viestiä lähetetty. Yritä uudelleen tai lähetä minulle sähköpostia.',
 
