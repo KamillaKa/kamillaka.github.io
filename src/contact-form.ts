@@ -2,11 +2,9 @@ import { onLanguageChange, t } from './i18n';
 import type { TranslationKey } from './translations';
 
 /*
- * ✏️ The form does NOT send anything until you add an endpoint here.
  * GitHub Pages can't run a backend, so use a form service such as
  * Formspree (https://formspree.io): create a form and paste its URL, e.g.
  *   const FORM_ENDPOINT = 'https://formspree.io/f/abcdwxyz';
- * When this is empty, the form shows an honest "not connected" message.
  */
 const FORM_ENDPOINT: string = 'https://formspree.io/f/xoedvnkw';
 
