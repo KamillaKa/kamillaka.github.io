@@ -53,7 +53,7 @@ const en = {
     'I care about clean code, accessibility, and details that make a site feel easy to use. Right now I’m building my skills in TypeScript, UI/UX design, and modern frontend development.',
   'about.p3':
     'I enjoy building things for the web and seeing an idea develop from a simple concept into something that is actually usable. I’m especially interested in creating clear, visually appealing and user-friendly digital experiences. I like learning new technologies and improving both the technical and design side of my work.',
-  'about.portraitAlt': 'Portrait placeholder. Replace with a photo of Kamilla.',
+  'about.portraitAlt': 'Kamilla looks at the camera while seated in a pink chair, wearing glasses and a black top.',
   'about.factsTitle': 'Quick facts',
   'about.factStudies': 'Studies',
   'about.factStudiesValue': 'ICT, Metropolia UAS',
@@ -176,7 +176,7 @@ const fi: Record<TranslationKey, string> = {
     'Minulle ovat tärkeitä siisti koodi, saavutettavuus ja yksityiskohdat, jotka tekevät sivustosta helppokäyttöisen. Tällä hetkellä kehitän osaamistani TypeScriptissä, UI/UX-suunnittelussa ja modernissa frontend-kehityksessä.',
   'about.p3':
     'Pidän verkkosivujen ja digitaalisten palveluiden rakentamisesta sekä siitä, miten alkuperäinen idea muuttuu vähitellen oikeasti toimivaksi kokonaisuudeksi. Olen erityisen kiinnostunut selkeiden, visuaalisesti miellyttävien ja helppokäyttöisten digitaalisten kokemusten suunnittelusta. Tykkään oppia uusia teknologioita ja kehittää sekä teknistä että visuaalista osaamistani.',
-  'about.portraitAlt': 'Kuvan paikkamerkki. Korvaa Kamillan valokuvalla.',
+  'about.portraitAlt': 'Kamilla istuu vaaleanpunaisessa tuolissa musta paita ja silmälasit yllään.',
   'about.factsTitle': 'Pikafaktat',
   'about.factStudies': 'Opinnot',
   'about.factStudiesValue': 'ICT, Metropolia AMK',
